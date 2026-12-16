@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@custom-variant dark {
+    @media (prefers-color-scheme: light) {
+        &:where(:root:has(#theme-toggle:checked), :root:has(#theme-toggle:checked) *) {
+            @slot;
+        }
+    }
+    @media (prefers-color-scheme: dark) {
+        &:where(:root:not(:has(#theme-toggle:checked)), :root:not(:has(#theme-toggle:checked)) *) {
+            @slot;
+        }
+    }
+}
+
+@custom-variant system-dark (@media (prefers-color-scheme: dark));
+
+@theme {
+    --font-sans: var(--font-plex);
+    --container-nav: 14em;
+}
+
+@utility focus-ring {
+    outline: 2px solid var(--color-blue-600);
+    outline-offset: 4px;
+    @variant dark {
+        outline-color: var(--color-blue-400);
+    }
+}
+
+:root {
+    color-scheme: light;
+    @variant dark {
+        color-scheme: dark;
+    }
+}

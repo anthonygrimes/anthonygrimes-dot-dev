@@ -1,0 +1,16 @@
+---
+import {Moon, Sun} from '@lucide/astro';
+---
+
+<header class="absolute top-4 right-4">
+    <input type="checkbox" role="switch" id="theme-toggle" class="peer sr-only"/>
+    <label
+            for="theme-toggle"
+            class="grid size-11 cursor-pointer place-items-center rounded-md text-zinc-700 transition-colors peer-focus-visible:focus-ring hover:text-zinc-950 dark:text-zinc-300 dark:hover:text-white"
+    >
+        <span class="sr-only system-dark:hidden">Dark theme</span>
+        <span class="sr-only hidden system-dark:inline">Light theme</span>
+        <Moon class="size-5 dark:hidden"/>
+        <Sun class="hidden size-5 dark:block"/>
+    </label>
+</header>

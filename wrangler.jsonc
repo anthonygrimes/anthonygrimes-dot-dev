@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "anthonygrimes-dot-dev",
+  "compatibility_date": "2026-12-10",
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "anthonygrimes.dev",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.anthonygrimes.dev",
+      "custom_domain": true
+    }
+  ]
+}
