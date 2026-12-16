@@ -3,6 +3,7 @@
   "name": "anthonygrimes-dot-dev",
   "compatibility_date": "2026-12-10",
   "preview_urls": true,
+  "previews": {},
   "assets": {
     "directory": "./dist"
   },
