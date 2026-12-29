@@ -15,14 +15,14 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@lucide/astro": "^1.94.0",
+    "@lucide/astro": "^1.95.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "typescript": "^6.0.3",
-    "wrangler": "^4.176.1"
+    "wrangler": "^4.177.0"
   }
 }
